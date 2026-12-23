@@ -753,3 +753,13 @@ a.p-card:hover .p-foot .go { color: var(--ink-2); }
      room to read as a drawing rather than a strip. */
   .p-feature-shot { aspect-ratio: 4 / 3; }
 }
+
+/* the feature drawing doubles as the link into its write-up */
+a:has(> .p-feature-shot) { display: block; border-radius: 3px; }
+a > .p-feature-shot {
+  transition: transform var(--hover) var(--ease), box-shadow var(--hover) var(--ease);
+}
+a:hover > .p-feature-shot, a:focus-visible > .p-feature-shot {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 38px #16261f1f;
+}

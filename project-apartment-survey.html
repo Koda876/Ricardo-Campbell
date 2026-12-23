@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apartment field survey — Ricardo Campbell</title>
+<meta name="description" content="Measuring a family apartment by hand with a 12-foot tape and drawing the floor plan in AutoCAD: method, difficulties, the misclosure at the kitchen corner, and what is still approximate.">
+<!-- how the link looks when it is shared: LinkedIn, iMessage, Slack, WhatsApp -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ricardo Campbell">
+<meta property="og:title" content="Apartment field survey — Ricardo Campbell">
+<meta property="og:description" content="Measuring a family apartment by hand with a 12-foot tape and drawing the floor plan in AutoCAD: method, difficulties, the misclosure at the kitchen corner, and what is still approximate.">
+<meta property="og:url" content="https://ricardo-campbell.netlify.app/project-apartment-survey.html">
+<meta property="og:image" content="https://ricardo-campbell.netlify.app/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ricardo Campbell, civil engineering student at LSU, class of 2029">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%230f7a4f%22/><text x=%2250%22 y=%2272%22 font-size=%2262%22 font-family=%22Georgia,serif%22 font-weight=%22600%22 fill=%22%23f2c14e%22 text-anchor=%22middle%22>R</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="here">Civil Engineering &middot; LSU 2029</span>
+    <span class="spacer"></span>
+    <a href="https://github.com/Koda876" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.9 18.3 5.2 18.3 5.2c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3Z"/></svg>
+      GitHub
+    </a>
+    <span class="sep"></span>
+    <a href="https://www.linkedin.com/in/ricardo-campbell-84b669419/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05a3.74 3.74 0 0 1 3.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14Zm1.78 13.02H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/></svg>
+      LinkedIn
+    </a>
+    <span class="sep"></span>
+    <a class="mail" href="mailto:rcamp56@lsu.edu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1Zm10 7.44L3.6 6H20.4L12 11.44ZM3 8.13V18h18V8.13l-9 5.83-9-5.83Z"/></svg>
+      rcamp56@lsu.edu
+    </a>
+  </div>
+</div>
+
+<header class="masthead" id="masthead">
+  <div class="wrap">
+    <a class="wordmark" href="index.html">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 0l5.2 13.6L42.4 8 37 21.2 48 24l-11 2.8 5.4 13.2-13.2-5.6L24 48l-5.2-13.6L5.6 40 11 26.8 0 24l11-2.8L5.6 8l13.2 5.6L24 0z"/></svg>
+      <span>
+        <span class="wm-name">Ricardo Campbell</span>
+        <span class="wm-sub">Civil Engineering</span>
+      </span>
+    </a>
+
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mast-nav">
+      <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span> Menu
+    </button>
+
+    <nav class="mast-nav" id="mast-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head with-drawing">
+    <div class="wrap narrow">
+      <p class="eyebrow">Project &middot; December 2026</p>
+      <h1>Apartment field survey</h1>
+      <p>
+        Measuring a two-bedroom apartment by hand with a twelve-foot tape, and drawing
+        the plan in AutoCAD.
+      </p>
+      <div class="btn-row">
+        <a class="btn" href="assets/projects/apartment-field-survey.pdf" download>Download the report (PDF)</a>
+        <a class="btn ghost" href="projects.html">All projects</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ the drawing, full width ============ -->
+  <section style="padding-bottom:0">
+    <div class="wrap media-wide reveal">
+      <img class="p-feature-shot"
+           src="assets/projects/apartment-survey.png"
+           alt="Labelled floor plan of the apartment: Bedroom 1 and Bedroom 2, living room, kitchen, laundry, a closet, two bathrooms, and a terrace at the lower left"
+           width="2400" height="1350">
+    </div>
+    <div class="wrap narrow">
+      <p class="p-feature-cap reveal">The finished plan. Not to scale here &mdash; the drawing itself is to scale.</p>
+    </div>
+  </section>
+
+  <div class="case">
+    <div class="wrap narrow">
+
+      <!-- ---------- 1 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">The project</p>
+        <h2>What I set out to do</h2>
+        <div class="prose">
+          <p>
+            I&rsquo;m a civil engineering sophomore at LSU, and I&rsquo;m teaching myself
+            AutoCAD. For my first project I measured my family&rsquo;s apartment by hand and
+            drew the floor plan.
+          </p>
+          <p>
+            I started in October 2026. It took about a month of work, with breaks for
+            classes and finals.
+          </p>
+        </div>
+      </section>
+
+      <!-- ---------- 2 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">Method</p>
+        <h2>How I measured</h2>
+        <div class="prose">
+          <p>
+            I used a basic tape measure, about twelve feet long, and measured every room
+            myself. Measuring along the floor was the easiest way to do it.
+          </p>
+        </div>
+        <ul class="bullets">
+          <li>
+            <strong>Walls longer than the tape.</strong> I marked where twelve feet hit,
+            measured the rest from that mark, and added the two together.
+          </li>
+          <li>
+            <strong>Checking my numbers.</strong> I measured some walls about three times
+            and kept the number that kept coming up. If a wall read 12.3 most of the time
+            and 11.1 once or twice, I went with 12.3 and threw out the 11.1 as a mistake.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ---------- 3 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">Difficulties</p>
+        <h2>What made it hard</h2>
+        <ul class="bullets" data-stagger>
+          <li class="reveal">
+            <strong>Carpet.</strong> This bothered me the most. It made it hard to get a
+            clean reading, and it&rsquo;s a big reason I had to go back and remeasure.
+          </li>
+          <li class="reveal">
+            <strong>Furniture.</strong> I had to move some of it to get to the walls.
+          </li>
+          <li class="reveal">
+            <strong>Where the living room meets the kitchen.</strong> My measurements there
+            kept coming out a few centimetres off. I remeasured, then shifted the lines a
+            little in AutoCAD until they met. Surveyors call that kind of gap a
+            <em>misclosure</em>.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ---------- 4 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">Lessons</p>
+        <h2>What I learned</h2>
+        <div class="prose">
+          <p>
+            <strong>You have to be very precise</strong>, especially when you don&rsquo;t
+            have great tools.
+          </p>
+          <p>
+            <strong>I also learned how to draw a wall the right way.</strong> On my early
+            drawings, I&rsquo;d measure a wall at, say, 88 centimetres and draw that line.
+            Then I&rsquo;d add the second line for the wall&rsquo;s thickness on the room
+            side, and the inside would shrink to about 85. The fix is to draw the measured
+            line first and put the thickness on the outside, so the room stays the size I
+            measured.
+          </p>
+        </div>
+      </section>
+
+      <!-- ---------- 5 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">Still open</p>
+        <h2>What I would not yet call finished</h2>
+        <ul class="bullets">
+          <li>
+            <strong>The living room and kitchen corner was adjusted to fit</strong>, so it
+            could be off by a few centimetres.
+          </li>
+          <li>
+            <strong>The laundry room entrance is approximate.</strong> You enter from the
+            kitchen, but its exact width and position still need to go in.
+          </li>
+        </ul>
+      </section>
+
+      <!-- ---------- 6 ---------- -->
+      <section class="case-section reveal">
+        <p class="sec-label">Next</p>
+        <h2>What I would do differently</h2>
+        <div class="prose">
+          <p>
+            Next time I&rsquo;d use a longer, better tape. I also want to add furniture to
+            the plan. After that, I&rsquo;d like to try redesigning the space &mdash; like
+            turning a spare spot into a gaming room &mdash; to see what&rsquo;s possible and
+            get the most out of it.
+          </p>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="assets/projects/apartment-field-survey.pdf" download>Download the report (PDF)</a>
+          <a class="btn ghost" href="contact.html">Get in touch</a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Ricardo Campbell</span>
+    <div class="foot-links">
+      <a href="index.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="resume.html">Resume</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
